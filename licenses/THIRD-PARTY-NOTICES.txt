@@ -1,0 +1,4 @@
+Island uses third-party components, including .NET, WebView2, NAudio, QRCoder, Windows SDK projections and the FFmpeg executable.
+The original Island code is proprietary; no open-source license is granted for it by this build. Third-party components keep their own licenses.
+FFmpeg bundled here is a separate program (GPLv3-or-later build with libx264). Its notices are preserved. Before distributing/selling, arrange the corresponding source and required distribution notices for this exact FFmpeg build and its dependencies; this build is not a certification of licensing compliance. See https://ffmpeg.org/legal.html and https://www.gyan.dev/ffmpeg/builds/ . Do not apply Island restrictions to third-party source rights.
+WebView2 offline installer is Microsoft-signed and installs the per-user Evergreen runtime only if chat needs it. Microsoft terms apply. Other online functions need internet and their own account/API access.

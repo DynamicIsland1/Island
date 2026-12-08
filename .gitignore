@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+*.pdb
+*.cs
+*.csproj
+*.sln
+*.exe
+*.dll
+Mapping.txt
+settings.json
+.env
+qa/
+_site/
