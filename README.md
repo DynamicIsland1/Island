@@ -9,7 +9,7 @@
 
 Windows 10 / 11 · x64 · Классическая / Graphite / Frost
 
-[Скачать Island для Windows](https://github.com/sergey4690sergey-beep/Island/releases/latest/download/Island-Setup.exe) · [Сайт Island](https://sergey4690sergey-beep.github.io/Island/) · [Все версии](https://github.com/sergey4690sergey-beep/Island/releases)
+[Скачать Island для Windows](https://github.com/DynamicIsland1/Island/releases/latest/download/Island-Setup.exe) · [Сайт Island](https://dynamicisland1.github.io/Island/) · [Все версии](https://github.com/DynamicIsland1/Island/releases)
 
 <img src="assets/weather.png" width="760" alt="Погода в Island">
 </div>
@@ -56,7 +56,7 @@ Island объединяет ежедневные действия в компа�
 
 ## Скачать
 
-[**Скачать установщик Island для Windows**](https://github.com/sergey4690sergey-beep/Island/releases/latest/download/Island-Setup.exe) — около 2 МБ.
+[**Скачать установщик Island для Windows**](https://github.com/DynamicIsland1/Island/releases/latest/download/Island-Setup.exe) — около 2 МБ.
 
 Установщик скачает автономный Island.exe (около 397 МиБ), проверит SHA-256 и установит приложение в папку пользователя. Нужен интернет. Отдельно устанавливать .NET не требуется. Windows 10 версии 2004+ / Windows 11, x64.
 
@@ -76,7 +76,8 @@ Island объединяет ежедневные действия в компа�
 
 Island — приложение с закрытым исходным кодом. В этом репозитории находятся сайт, скриншоты и документация. Готовые EXE доступны в Releases; исходники приложения здесь не публикуются.
 
-[Сайт](https://sergey4690sergey-beep.github.io/Island/) · [Сообщить о проблеме](https://github.com/sergey4690sergey-beep/Island/issues)
+[Сайт](https://dynamicisland1.github.io/Island/) · [Сообщить о проблеме](https://github.com/DynamicIsland1/Island/issues)
 
 Сайт использует обычные HTML, CSS и JavaScript. Публикация — GitHub Pages. Сторонние компоненты сохраняют свои лицензии; исходники сайта не являются исходниками приложения.
+
 
